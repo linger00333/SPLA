@@ -1,0 +1,22 @@
+{
+  "pure_rgb": {
+    "epochs": 70,
+    "evaluation_split": "validation",
+    "peak_map50": 0.987267,
+    "peak_map50_epoch_csv": 4,
+    "peak_map50_95": 0.507282,
+    "peak_map50_95_epoch_csv": 41,
+    "selected_best_map50_95": 0.465578,
+    "last10_map50_95": 0.4897729
+  },
+  "pure_ir": {
+    "epochs": 70,
+    "evaluation_split": "validation",
+    "peak_map50": 0.992471,
+    "peak_map50_epoch_csv": 40,
+    "peak_map50_95": 0.599209,
+    "peak_map50_95_epoch_csv": 65,
+    "selected_best_map50_95": 0.564953,
+    "last10_map50_95": 0.5895795
+  }
+}

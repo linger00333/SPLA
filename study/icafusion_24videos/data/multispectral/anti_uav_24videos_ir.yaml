@@ -1,0 +1,10 @@
+modality: ir
+path: datasets/anti_uav_24videos
+nc: 1
+names: [uav]
+train_rgb: datasets/anti_uav_24videos/infrared/train
+train_ir: datasets/anti_uav_24videos/infrared/train
+val_rgb: datasets/anti_uav_24videos/infrared/val
+val_ir: datasets/anti_uav_24videos/infrared/val
+test_rgb: datasets/anti_uav_24videos/infrared/test
+test_ir: datasets/anti_uav_24videos/infrared/test

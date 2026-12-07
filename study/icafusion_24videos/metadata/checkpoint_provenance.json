@@ -1,0 +1,18 @@
+{
+  "pure_rgb/best": {
+    "source_checkpoint_sha256": "f833a12cf64723bcee48e19f261cef9c0b9f6108b9f4fbfdaa9bc70d0cb223c5",
+    "source_path_relative": "runs/train/pure_rgb/weights/best.pt"
+  },
+  "pure_rgb/last": {
+    "source_checkpoint_sha256": "bcbc2db00f9f42aa3af56b9da9ddbe3b33df25ddfd3bd8c934ac47e816ffe71a",
+    "source_path_relative": "runs/train/pure_rgb/weights/last.pt"
+  },
+  "pure_ir/best": {
+    "source_checkpoint_sha256": "06e891558954ba74769a214e78485723c1d8deb7aa700c79754b199500773748",
+    "source_path_relative": "runs/train/pure_ir/weights/best.pt"
+  },
+  "pure_ir/last": {
+    "source_checkpoint_sha256": "9457fcf93935349e5a363c3887de307a2f23987db1a1e2e1c6e2ceae71bb979a",
+    "source_path_relative": "runs/train/pure_ir/weights/last.pt"
+  }
+}

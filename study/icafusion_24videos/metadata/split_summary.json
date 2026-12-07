@@ -1,0 +1,264 @@
+{
+  "seed": 2026,
+  "sequences": [
+    {
+      "split": "train",
+      "sequence": "20190925_131530_1_4",
+      "source_group": "20190925_131530_1",
+      "phase": "day",
+      "attributes": [
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_141417_1_3",
+      "source_group": "20190925_141417_1",
+      "phase": "day",
+      "attributes": [
+        "FM",
+        "TC",
+        "TC-HARD"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_143900_1_3",
+      "source_group": "20190925_143900_1",
+      "phase": "day",
+      "attributes": [
+        "FM",
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_152412_1_8",
+      "source_group": "20190925_152412_1",
+      "phase": "day",
+      "attributes": [
+        "FM",
+        "SV",
+        "LR",
+        "TC",
+        "TC-MID"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_103046_1_5",
+      "source_group": "20190926_103046_1",
+      "phase": "day",
+      "attributes": [
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_130341_1_3",
+      "source_group": "20190926_130341_1",
+      "phase": "day",
+      "attributes": [
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_141816_1_7",
+      "source_group": "20190926_141816_1",
+      "phase": "day",
+      "attributes": [
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_142435_1_2",
+      "source_group": "20190926_142435_1",
+      "phase": "day",
+      "attributes": []
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_194211_1_7",
+      "source_group": "20190925_194211_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "SV",
+        "LI",
+        "LR",
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_200320_1_6",
+      "source_group": "20190925_200320_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "LI"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_205804_1_1",
+      "source_group": "20190925_205804_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "SV",
+        "LI",
+        "LR",
+        "OV"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_210802_1_4",
+      "source_group": "20190925_210802_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "LI",
+        "OV"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190925_222534_1_1",
+      "source_group": "20190925_222534_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "SV",
+        "LI"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_183941_1_6",
+      "source_group": "20190926_183941_1",
+      "phase": "night",
+      "attributes": [
+        "LI"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_193515_1_7",
+      "source_group": "20190926_193515_1",
+      "phase": "night",
+      "attributes": [
+        "LI",
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "train",
+      "sequence": "20190926_195921_1_7",
+      "source_group": "20190926_195921_1",
+      "phase": "night",
+      "attributes": [
+        "LI",
+        "TC",
+        "TC-EASY"
+      ]
+    },
+    {
+      "split": "val",
+      "sequence": "20190925_140917_1_6",
+      "source_group": "20190925_140917_1",
+      "phase": "day",
+      "attributes": [
+        "SV",
+        "LR",
+        "TC",
+        "TC-HARD"
+      ]
+    },
+    {
+      "split": "val",
+      "sequence": "20190926_143632_1_2",
+      "source_group": "20190926_143632_1",
+      "phase": "day",
+      "attributes": []
+    },
+    {
+      "split": "val",
+      "sequence": "20190925_183946_1_3",
+      "source_group": "20190925_183946_1",
+      "phase": "night",
+      "attributes": [
+        "LI"
+      ]
+    },
+    {
+      "split": "val",
+      "sequence": "20190926_183400_1_4",
+      "source_group": "20190926_183400_1",
+      "phase": "night",
+      "attributes": [
+        "LI"
+      ]
+    },
+    {
+      "split": "test",
+      "sequence": "20190926_095902_1_4",
+      "source_group": "20190926_095902_1",
+      "phase": "day",
+      "attributes": [
+        "SV"
+      ]
+    },
+    {
+      "split": "test",
+      "sequence": "20190926_111509_1_8",
+      "source_group": "20190926_111509_1",
+      "phase": "day",
+      "attributes": [
+        "TC",
+        "TC-MID"
+      ]
+    },
+    {
+      "split": "test",
+      "sequence": "20190925_193610_1_8",
+      "source_group": "20190925_193610_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "SV",
+        "LI"
+      ]
+    },
+    {
+      "split": "test",
+      "sequence": "20190925_200805_1_4",
+      "source_group": "20190925_200805_1",
+      "phase": "night",
+      "attributes": [
+        "FM",
+        "SV",
+        "LI",
+        "LR",
+        "TC",
+        "TC-HARD"
+      ]
+    }
+  ],
+  "counts": {
+    "train_pairs": 1920,
+    "val_pairs": 480,
+    "test_pairs": 480
+  },
+  "manifest_sha256": "ce94038abc781a5de26c2183f832f58b390ff2695b9b4c700cca5cdc5c942904"
+}

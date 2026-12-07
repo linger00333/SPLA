@@ -1,0 +1,46 @@
+{
+  "checkpoint_checks": [
+    {
+      "run": "pure_rgb",
+      "checkpoint": "best",
+      "state_tensors": 350,
+      "exact_tensor_equality": true,
+      "exact_prediction_equality": true
+    },
+    {
+      "run": "pure_rgb",
+      "checkpoint": "last",
+      "state_tensors": 350,
+      "exact_tensor_equality": true,
+      "exact_prediction_equality": true
+    },
+    {
+      "run": "pure_ir",
+      "checkpoint": "best",
+      "state_tensors": 350,
+      "exact_tensor_equality": true,
+      "exact_prediction_equality": true
+    },
+    {
+      "run": "pure_ir",
+      "checkpoint": "last",
+      "state_tensors": 350,
+      "exact_tensor_equality": true,
+      "exact_prediction_equality": true
+    }
+  ],
+  "regression_and_smoke": {
+    "run": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true,
+    "regression_checks_already_passed": 10,
+    "smoke_checks_with_external_assets": 5
+  },
+  "torch": "2.11.0+cu128",
+  "cuda_available": true,
+  "full_training_started": false,
+  "fusion_results_published": false,
+  "external_test_assets": "Existing local prepared dataset and official COCO checkpoint; not included in publication. Smoke asset ROOT set in-memory to the existing source project; tested runtime imported from the publication directory."
+}

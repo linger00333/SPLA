@@ -1,0 +1,10 @@
+modality: fusion
+path: datasets/anti_uav_24videos
+nc: 1
+names: [uav]
+train_rgb: datasets/anti_uav_24videos/visible/train
+train_ir: datasets/anti_uav_24videos/infrared/train
+val_rgb: datasets/anti_uav_24videos/visible/val
+val_ir: datasets/anti_uav_24videos/infrared/val
+test_rgb: datasets/anti_uav_24videos/visible/test
+test_ir: datasets/anti_uav_24videos/infrared/test

@@ -121,6 +121,18 @@ the AGPL-3.0 license are retained. See [NOTICE](NOTICE.md) and [LICENSE](LICENSE
 The original supplied kit archive SHA-256 and source checkpoint hashes are
 recorded under `artifacts/records` and `models/registry.json`.
 
-Repository text, filenames, configuration values, and model metadata use ASCII.
+The original SPLA publication text, filenames, configuration values, and model metadata use ASCII; the separate ICAFusion appendix preserves upstream source comments.
 Machine paths are replaced with portable aliases. Model files contain tensors
 and explicit portable metadata, without original training checkpoint objects.
+
+
+## Separate ICAFusion 24-video appendix
+
+The [ICAFusion appendix](study/icafusion_24videos/README.md) contains the corrected
+YOLOv5/ICAFusion implementation and the valid completed pure-RGB and pure-IR
+baselines, including per-epoch records, TensorBoard events, aggregate curves and
+tensor-only model weights. It is independent of the SPLA/YOLOv11 study above.
+Defective historical fusion experiments and their checkpoints are excluded.
+No completed results for the final corrected ICAFusion fusion implementation
+were present in the supplied workspace; none are claimed. See the appendix for
+provenance, environment requirements, loading and reproduction commands.
